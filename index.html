@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTech Academy</title>
+</head>
+<body>
+    <h1>DevTech Academy</h1>
+    
+    <!-- Formulário de Cadastro -->
+    <section id="form-section">
+        <h2>Cadastro de Aluno</h2>
+        <form id="alunoForm">
+            <div>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            
+            <div>
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade" min="0" required>
+            </div>
+            
+            <div>
+                <label for="curso">Curso:</label>
+                <select id="curso" name="curso" required>
+                    <option value="">Selecione um curso</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Python">Python</option>
+                    <option value="Java">Java</option>
+                </select>
+            </div>
+            
+            <div>
+                <label for="notaFinal">Nota Final:</label>
+                <input type="number" id="notaFinal" name="notaFinal" min="0" max="10" step="0.1" required>
+            </div>
+            
+            <button type="submit" id="cadastrarBtn">Cadastrar Aluno</button>
+            <button type="button" id="cancelarBtn" style="display: none;">Cancelar Edição</button>
+        </form>
+    </section>
+    
+    <!-- Tabela de Alunos -->
+    <section id="tabela-section">
+        <h2>Lista de Alunos</h2>
+        <table id="tabelaAlunos" border="1">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Idade</th>
+                    <th>Curso</th>
+                    <th>Nota Final</th>
+                    <th>Situação</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="corpoTabela">
+                <!-- Dados serão inseridos dinamicamente -->
+            </tbody>
+        </table>
+    </section>
+    
+    <!-- Relatórios -->
+    <section id="relatorios-section">
+        <h2>Relatórios</h2>
+        
+        <div>
+            <button id="btnAprovados">Listar Alunos Aprovados</button>
+            <button id="btnMediaNotas">Calcular Média das Notas</button>
+            <button id="btnMediaIdades">Calcular Média das Idades</button>
+            <button id="btnOrdemAlfabetica">Listar em Ordem Alfabética</button>
+            <button id="btnAlunosPorCurso">Quantidade por Curso</button>
+        </div>
+        
+        <div id="resultadoRelatorios">
+            <!-- Resultados dos relatórios serão exibidos aqui -->
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
