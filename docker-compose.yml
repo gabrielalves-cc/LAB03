@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  sistema-funcionarios:
+    container_name: sistema-devtech-academy
+    build: .
+    ports:
+      - "8080:80"
+    restart: unless-stopped
